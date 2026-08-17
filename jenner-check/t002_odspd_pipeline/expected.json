@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T23:45:00Z",
+  "_captured_run_id": "r_c3bb0ae363eb4e5994099b24f8a8c37e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.demo",
+    "NOTE: Wrote work.demo (5 rows, 2 columns).",
+    "NOTE: PROC PRINT data=work.demo",
+    "NOTE: PROC PRINT completed: 5 observations printed, 2 variables",
+    "NOTE: ODSPD_currentLibrary=work ODSPD_currentCatalog=demodoc"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

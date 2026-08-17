@@ -1,0 +1,6 @@
+
+Protocol ID                                                                                           PLACEHOLDER-0001                                                                                    
+Short title                                                                                           Placeholder Study Title                                                                             
+Sponsor protocal ID                                                                                   SPONSOR-0001                                                                                        
+File name                                                                                             PLACEHOLDER_OUTPUT.DOCX                                                                             
+Date                                                                                                  2020-01-01

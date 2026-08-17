@@ -1,0 +1,17 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA header
+
+
+NOTE: Wrote header (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REPORT data=header
+
+NOTE: PROC REPORT output 5 observations with 2 variables.
+
+NOTE: Read 5 rows from header.
+NOTE: Wrote (console) (5 rows, 2 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

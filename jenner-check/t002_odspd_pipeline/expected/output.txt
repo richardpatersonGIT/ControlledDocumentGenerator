@@ -1,0 +1,9 @@
+
+  Obs   site  subj
+-----  -----  ----
+    1  SiteA   101
+    2  SiteA   102
+    3  SiteB   201
+    4  SiteB   202
+    5  SiteC   301
+

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T23:50:00Z",
+  "_captured_run_id": "r_c69083b059514daaa977a18713e86d63",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: STYLE template 'styles.listingocs' has been stored (5 elements).",
+    "NOTE:   Parent: styles.Monospace",
+    "NOTE: DATA work.listing_demo",
+    "NOTE: PROC PRINT completed: 4 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
