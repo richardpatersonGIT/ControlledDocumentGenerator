@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T23:40:00Z",
+  "_captured_run_id": "r_c55a944a9c35481d9b45b1d2f9f44bd2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA header",
+    "NOTE: Wrote header (5 rows, 2 columns).",
+    "NOTE: PROC REPORT data=header",
+    "NOTE: PROC REPORT output 5 observations with 2 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

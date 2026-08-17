@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_style_template",
+  "source_file": "Macros/OCS_code.sas",
+  "source_blob_sha": "e50877c994447f9411394c1877ea17cf6cc9d720",
+  "source_commit": "c160556d14214f9f4cfa9b24742c37a34ac28bd8",
+  "notes": "The repo's PROC TEMPLATE definition of styles.listingOCS (Courier New 8pt body text, right-justified data cells, fixed body margins, bold 24pt Arial content titles), reproduced unmodified, applied via ODS LISTING to a small mock 4-row metrics dataset and PROC PRINT so the style definition itself is exercised end to end."
+}

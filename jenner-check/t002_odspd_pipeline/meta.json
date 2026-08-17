@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_odspd_pipeline",
+  "source_file": "Macros/OCS_code.sas",
+  "source_blob_sha": "e50877c994447f9411394c1877ea17cf6cc9d720",
+  "source_commit": "c160556d14214f9f4cfa9b24742c37a34ac28bd8",
+  "notes": "Caller exercising %ODSPD_Init, %ODSPD_Open and %ODSPD_Close together -- the open/close bracket this library wraps around each captured report section (ODS DOCUMENT open in write mode, then close). Macro bodies reproduced unmodified; added a small mock 5-row site/subject dataset and a PROC PRINT as the content captured between open and close, since the upstream macros take no data of their own."
+}
